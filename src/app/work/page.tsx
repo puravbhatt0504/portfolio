@@ -33,11 +33,12 @@ const ORDERED_WORKS = [
     homepage: "https://pulseboard-fmbj.onrender.com",
   },
   {
-    title: "Urban Policy Simulation",
-    aliases: ["urban-policy-simulation", "simulation-sys", "simulation_sys"],
+    title: "Munshi",
+    aliases: ["munshi"],
     description:
-      "Agent-based simulation platform for testing zoning, transit, and housing policy on real city data before it is enacted, with AI-generated scenarios and explanations.",
+      "Tool-calling AI agent for office ops in English and Hinglish: identity from the session, permissions checked in code, human approval on writes, and deterministic invoice checks that ignore prompt injection. Evaluated on Groq and Gemini; MCP server.",
     language: "Python",
+    homepage: "https://munshi-3n0y.onrender.com",
   },
   {
     title: "ExpenseLens",

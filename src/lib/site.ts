@@ -136,10 +136,11 @@ export const featuredProjects: FeaturedProject[] = [
     demoVideo: "/pulseboard-demo.mp4",
   },
   {
-    name: "Urban Policy Simulation",
-    tag: "Simulation · AI · Python",
-    desc: "Team agent-based simulation for testing transit and housing policy before it is enacted. I built its evaluation: 20 seeds × 11 scenarios with 95% CIs and pre-registered hypotheses, calibrated against Delhi's RITES survey, which found and fixed two engine bugs.",
-    image: "/projects/urban-policy-simulation.png",
-    repo: "https://github.com/simulationsys/urban-policy-simulation",
+    name: "Munshi",
+    tag: "Python · FastAPI · LLM tool calling · MCP",
+    desc: "Tool-calling AI agent for office ops (leave, tasks, invoice checks) in English and Hinglish: permissions checked in code, writes need human approval, and a 48-case eval on Groq and Gemini blocked 9/9 unauthorized requests. Ships an MCP server.",
+    image: "/projects/munshi.jpg",
+    repo: "https://github.com/puravbhatt0504/munshi",
+    live: "https://munshi-3n0y.onrender.com",
   },
 ];
