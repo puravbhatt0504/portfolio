@@ -8,7 +8,7 @@ export const siteConfig = {
   url: "https://puravbhatt.me",
   description:
     "Portfolio of Purav Bhatt, a full-stack and AI engineer building reliable backends, production LLM features, and Flutter and Next.js apps.",
-  availability: "Open to full-time roles, contract work, and product collaborations.",
+  availability: "Open to internships from January 2027, full-time roles, and contract work.",
   email: "pbhatt340@gmail.com",
   linkedin: "https://www.linkedin.com/in/pb0504/",
   resumeUrl: "/resume.pdf",
@@ -67,10 +67,10 @@ export type TimelineEntry = {
 
 export const experience: TimelineEntry[] = [
   {
-    title: "Full-Stack Developer",
+    title: "Full-Stack Developer Intern",
     org: "City Fire Services India",
     location: "Delhi, India",
-    period: "Sep 2025 – Sep 2026",
+    period: "Sep 2025 – Oct 2026",
     points: [
       "Built and shipped Marka, the attendance and payroll platform used daily by field crews: two Flutter apps and a Next.js admin portal on Supabase.",
       "Designed the PostgreSQL data layer with Row-Level Security on every table; payroll and secret handling run server-side in Supabase Edge Functions, scheduled via pg_cron.",
